@@ -14,7 +14,7 @@ private:
 
 public:
     void leftRotate(vector<int>& nums, int k) {
-        // Rotation does not change an array with at most one element.
+        // Rotation does not change an array with at most one element
         if (nums.size() <= 1) {
             return;
         }
